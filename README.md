@@ -12,6 +12,10 @@
 Yongxiang He, Jiong Li, Wei Zheng, Junhong Liu, Zhaojun Dong, Lu Yang, Shuting Tang, Yanping Zou, Tianyu Gao, Yuqian Yang, Zhenpeng Mo, Shuming Wang, Yuehua He, Changyong Tang, Jianhong Luo, Jingwei Zhao, Guoqing Guo, Huiliang Li, Lin Xiao. "Hypomyelination in autism-associated neuroligin-3 mutant mice impairs parvalbumin interneuron excitability, gamma oscillations, and sensory discrimination". *Nature Communications* 16, 6382 (2025).
 DOI: [10.1038/s41467-025-61455-0](https://doi.org/10.1038/s41467-025-61455-0) - [Europe PMC (PMC12246190)](https://europepmc.org/article/PMC/PMC12246190)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are the 30 cells (15 WT, 15 KI) of six electrophysiological properties of layer II/III PV+ interneurons, in the sheet "Supplementary Table 1" of `41467_2025_61455_MOESM4_ESM.xls`, the file the article lists as "Source Data" (rows 3-8, columns B-AE). `pv_interneuron_properties.csv` is a transcription of that sheet; `fig6c_spike_frequency.csv` is the sheet "Figure 6", panel 6c.
@@ -168,7 +172,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by STI 2030-Major Project of China (2021ZD0201703 to L.X.); National Natural Science Foundation of China (32170957 and 31970913 to L.X.; U22A20306 to J.-h.L. (Jianhong Luo)); Guangdong Basic and Applied Basic Research Foundation (2021A1515012156 to L.X.); and the Key-Area Research and Development Program of Guangdong Province (2019B030335001 to L.X.), and Striving for the First-Class, Improving Weak Links and Highlighting Features (SIH) Key Discipline for Psychology in South China Normal University."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
